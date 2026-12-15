@@ -1,0 +1,8 @@
+.angular/
+dist/
+coverage/
+node_modules/
+src/app/core/api/generated/
+src/app/core/api/model/
+pnpm-lock.yaml
+openapi.json
